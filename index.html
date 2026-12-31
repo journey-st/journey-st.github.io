@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>AI 데이터 저널리스트 과정 수업 자료</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="theme.js"></script><link rel="stylesheet" href="soft.css"><link rel="stylesheet" href="fonts/pretendard.css"><link rel="stylesheet" href="theme.css">
+<style>
+.top{background:light-dark(#f7f8fbe0,#0d1117e0);backdrop-filter:blur(10px)}.logo::before{content:"";width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,#2563eb,#8b5cf6)}.top nav{margin:0 0 0 auto}
+.hero{padding:64px 0 40px;margin:0;display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:28px 48px;align-items:center}.face{display:block;width:100%;height:auto;border-radius:50%;box-shadow:0 8px 32px #10182826}.hero .eye{color:var(--main);font-weight:700;font-size:.86em;letter-spacing:.04em;margin:0 0 14px!important}
+.hero h1{font-size:clamp(32px,4.6vw,52px);line-height:1.22;letter-spacing:-.035em}.grad{background:linear-gradient(90deg,light-dark(#2563eb,#58a6ff),light-dark(#8b5cf6,#b392f0));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.stats .card{padding:22px 24px}.stats b{display:block;font-size:1.9em;line-height:1.25;font-weight:800;letter-spacing:-.02em}.stats span{color:var(--sub);font-size:.92em}
+.card{border-radius:14px;box-shadow:0 1px 2px #1018280a,0 4px 16px #1018280d}
+.sec{padding-top:68px}.sec h2{font-size:1.7em;margin-bottom:22px}.sec h2 small{font-size:.55em;font-weight:500;color:var(--sub);margin-left:10px;letter-spacing:0}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.fields .card{padding:22px}.fields h3{font-size:1.02em;margin-bottom:14px}
+.tagz{display:flex;flex-wrap:wrap;gap:8px}.tagz a{background:var(--soft);border-radius:99px;padding:7px 14px;font-size:.9em;text-decoration:none}.tagz a:hover{color:var(--main)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:16px}.repo{display:flex;flex-direction:column;padding:22px 24px;text-decoration:none;transition:border-color .15s,transform .15s}.repo:hover{border-color:var(--main);transform:translateY(-2px)}
+.hd{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.hd b{font-size:1.1em;line-height:1.45}.hd i{flex:none;font-style:normal;font-size:.8em;font-weight:650;color:var(--main);background:var(--soft);border-radius:99px;padding:4px 11px}
+.feat ul{margin-top:12px;padding-left:1.15em;color:var(--sub);line-height:1.8}
+.bar{display:grid;gap:12px;margin-bottom:20px}.find{width:100%;height:54px;border:1px solid var(--line);border-radius:12px;padding:0 20px;background:light-dark(#fff,#151b24);font-size:1.02em}.chips button{border-radius:99px;min-height:44px;font-size:.94em}#tags button{border:0;background:none;color:var(--sub);padding:0 8px;text-decoration:underline;text-underline-offset:4px}#tags{gap:2px;align-items:center}
+.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.m{text-decoration:none;flex:1}.m p{color:var(--sub);font-size:.94em;margin-top:8px}.lk{display:flex;gap:20px;margin-top:14px}.lk a{color:var(--main);font-weight:700;font-size:.93em;text-underline-offset:4px;padding-block:8px}
+.res{display:grid;gap:10px;margin:0;padding:0}.res>*{padding:18px 22px;text-decoration:none}.res a:hover{border-color:var(--main)}.res b{font-size:1.1em}.res span{display:block;color:var(--sub);font-size:.93em}
+@media (max-width:940px){.logo{margin-right:auto}.fields,.cards{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.hero{padding:32px 0 28px;grid-template-columns:1fr}.face{width:180px}.stats{grid-template-columns:1fr 1fr}.fields,.cards,.feat{grid-template-columns:1fr}.sec{padding-top:48px}.top .wrap{flex-wrap:nowrap}.top .s{padding:0 11px;font-size:15px}.top .pdf{display:none}}
+</style></head><body>
+<header class="top"><div class="wrap"><a class="logo" href="./"><span>수업 자료</span></a><nav aria-label="이 페이지"><a href="#featured">오늘 볼 수업</a><a href="#lessons">전체 수업</a></nav><button id="big" class="s" aria-pressed="false">큰 글씨</button></div></header>
+<main class="wrap"><section class="hero"><img class="face" src="profile.webp" width="640" height="640" alt="금색 헬멧을 쓴 3D 우주인 얼굴"><div><p class="eye">AI 데이터 저널리스트 과정</p><h1>데이터로 찾고,<br><span class="grad">AI와 함께 만드는 뉴스</span></h1><p>뉴스, AI 도구, 웹, GitHub, 데이터까지. 처음 배우는 사람을 위한 16주 수업 자료</p><div class="row"><a class="btn p" href="start/">첫날 안내</a><a class="btn" href="#lessons">전체 수업 보기</a></div></div></section>
+<section class="stats" aria-label="과정 한눈에 보기"><div class="card"><b>7개</b><span>수업 페이지</span></div><div class="card"><b>16주</b><span>전체 과정</span></div><div class="card"><b>80일</b><span>수업 일수</span></div><div class="card"><b>23개</b><span>지난 훈련생 작품</span></div></section>
+<section class="sec" id="featured"><h2>오늘 볼 수업</h2><div class="feat"><a class="card repo" href="start/"><span class="hd"><b>첫날 안내</b><i>시작하기</i></span><ul><li>QR 접속</li><li>설문과 수업 폴더 바로가기</li><li>첫날 순서와 준비물</li></ul></a><a class="card repo" href="news-forms/"><span class="hd"><b>뉴스의 형태와 언론사</b><i>뉴스</i></span><ul><li>속보, 단신, 리포트, 특보 비교</li><li>폭설과 우주 신호 예시</li><li>제목 검사 게임</li></ul></a><a class="card repo" href="ot/"><span class="hd"><b>오리엔테이션</b><i>시작하기</i></span><ul><li>16주 과정 한눈에 보기</li><li>출석 방법</li><li>준비 체크리스트</li></ul></a><a class="card repo" href="course/"><span class="hd"><b>지난 작품과 주차별 수업</b><i>시작하기</i></span><ul><li>훈련생 작품 23개</li><li>팀 프로젝트 전까지 11주 수업</li></ul></a></div></section>
+<section class="sec" id="lessons"><h2><span id="lt">전체 수업</span><small id="cnt">7개</small></h2>
+<div class="bar"><input id="q" class="find" type="search" placeholder="검색: 출석, 압축, 속보" aria-label="수업 자료 검색" autocomplete="off"><div class="chips" id="flt"><button aria-pressed="true">전체</button><button aria-pressed="false">시작하기</button><button aria-pressed="false">뉴스</button></div><div class="chips" id="tags"></div></div>
+<ul id="out" class="cards" aria-live="polite"><li class="card repo" data-g="시작하기"><a class="m" href="start/"><span class="hd"><b>첫날 안내</b><i>시작하기</i></span><p>QR 접속, 설문과 수업 폴더 버튼, 첫날 순서, 준비물</p></a><div class="lk"><a href="start/">수업 보기</a></div></li><li class="card repo" data-g="시작하기"><a class="m" href="course/"><span class="hd"><b>지난 작품과 주차별 수업</b><i>시작하기</i></span><p>훈련생 작품 23개, 팀 프로젝트 전까지 11주 수업 한눈에 보기</p></a><div class="lk"><a href="course/">수업 보기</a></div></li><li class="card repo" data-g="시작하기"><a class="m" href="ot/"><span class="hd"><b>오리엔테이션</b><i>시작하기</i></span><p>첫날 시간표, 16주 로드맵, 출석 방법, 준비 체크리스트</p></a><div class="lk"><a href="ot/">수업 보기</a></div></li><li class="card repo" data-g="시작하기"><a class="m" href="chrome-setup/"><span class="hd"><b>Chrome 설치와 기본 브라우저</b><i>시작하기</i></span><p>공식 다운로드 화면, 설치 순서, 기본 브라우저로 바꾸고 확인하는 방법</p></a><div class="lk"><a href="chrome-setup/">수업 보기</a></div></li><li class="card repo" data-g="시작하기"><a class="m" href="whale-on/"><span class="hd"><b>웨일온 회의실 입장하기</b><i>시작하기</i></span><p>웨일 설치와 로그인, 회의 참여 메뉴, 마이크·카메라, 화면 공유 방법</p></a><div class="lk"><a href="whale-on/">수업 보기</a></div></li><li class="card repo" data-g="시작하기"><a class="m" href="zip/"><span class="hd"><b>압축 파일 풀기</b><i>시작하기</i></span><p>설치 없이 윈도우 기본 기능으로 압축 풀기와 압축하기, 7-Zip은 필요할 때만</p></a><div class="lk"><a href="zip/">수업 보기</a></div></li><li class="card repo" data-g="뉴스"><a class="m" href="news-forms/"><span class="hd"><b>뉴스의 형태와 언론사</b><i>뉴스</i></span><p>속보, 단신, 리포트, 특보 비교. 폭설과 우주 신호 예시, 제목 검사 게임</p></a><div class="lk"><a href="news-forms/">수업 보기</a></div></li></ul></section></main>
+<footer>AI 데이터 저널리스트 과정 수업 자료</footer>
+<script src="search.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),q=$('q'),out=$('out'),all=out.innerHTML;
+const norm=s=>s.toLowerCase().replace(/\s+/g,'');
+let g='전체';
+const pick=v=>{g=v;[...$('flt').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===v))};
+const show=()=>{
+  const w=q.value.trim().split(/\s+/).map(norm).filter(Boolean);
+  if(!w.length){out.innerHTML=all;out.className='cards';$('lt').textContent='전체 수업';let c=0;[...out.children].forEach(e=>{e.hidden=g!=='전체'&&e.dataset.g!==g;c+=!e.hidden});$('cnt').textContent=c+'개';return}
+  pick('전체');$('cnt').textContent='';
+  const r=PAGES.map(o=>{const t=norm(o.title),k=norm(o.keys),b=norm(o.text);
+    return{o,n:w.every(x=>(t+k+b).includes(x))?w.reduce((a,x)=>a+(t.includes(x)?4:0)+(k.includes(x)?2:0)+(b.includes(x)?1:0),0):0}}).filter(x=>x.n).sort((a,b)=>b.n-a.n);
+  $('lt').textContent=`검색 결과 ${r.length}개`;out.className='res';out.replaceChildren();
+  if(!r.length){const p=document.createElement('p');p.className='card';p.textContent='결과 없음. 더 짧은 단어로 검색';out.append(p)}
+  r.forEach(({o})=>{const a=document.createElement('a'),b=document.createElement('b'),s=document.createElement('span');a.href=o.url;b.textContent=o.title;s.textContent=o.lesson+': '+o.text.slice(0,70)+(o.text.length>70?'…':'');a.className='card';a.append(b,s);out.append(a)})};
+q.oninput=show;
+$('flt').onclick=e=>{if(e.target.tagName==='BUTTON'){q.value='';pick(e.target.textContent);show()}};
+TAGS.forEach(t=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>{q.value=t;show();$('lt').scrollIntoView({block:'center'})};$('tags').append(b)});
+const get=()=>{try{return localStorage.getItem('ot-big')==='1'}catch{return false}};
+const big=v=>{document.documentElement.classList.toggle('big',v);$('big').setAttribute('aria-pressed',v);$('big').textContent=v?'보통 글씨':'큰 글씨'};
+big(get());$('big').onclick=()=>{const v=!document.documentElement.classList.contains('big');big(v);try{localStorage.setItem('ot-big',v?'1':'0')}catch{}};
+}
+</script></body></html>
